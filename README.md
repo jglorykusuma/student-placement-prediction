@@ -4,7 +4,16 @@
 This project uses Machine Learning to analyze student academic and personal attributes and predict their placement status.
 
 It also provides an interactive dashboard built using Streamlit to explore placement data and make sample predictions.
+## Dashboard Screenshots
 
+### 1. Dashboard Overview
+![Dashboard Overview](screenshots/dashboard.png)
+
+### 2. Placement Analysis
+![Placement Analysis](screenshots/placement_analysis.png)
+
+### 3. Student Placement Prediction
+![Placement Prediction](screenshots/prediction.png)
 ## Objectives
 - Analyze student placement data.
 - Identify factors associated with placement outcomes.
