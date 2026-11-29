@@ -1,0 +1,16 @@
+Column_Name,Data_Type,Missing_Values,Unique_Values
+sl_no,int64,0,215
+gender,object,0,2
+ssc_p,float64,0,103
+ssc_b,object,0,2
+hsc_p,float64,0,97
+hsc_b,object,0,2
+hsc_s,object,0,3
+degree_p,float64,0,89
+degree_t,object,0,3
+workex,object,0,2
+etest_p,float64,0,100
+specialisation,object,0,2
+mba_p,float64,0,205
+status,object,0,2
+salary,float64,67,45

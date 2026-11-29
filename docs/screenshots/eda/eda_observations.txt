@@ -1,0 +1,17 @@
+# Exploratory Data Analysis – Preliminary Findings
+
+1. The dataset contains 215 student records, of which 148 students were placed and 67 students were not placed.
+
+2. The overall placement rate is 68.84%, while the non-placement rate is 31.16%.
+
+3. The 10th percentage distribution shows that student academic performance covers a broad range, with many observations concentrated around 60–75%.
+
+4. MBA percentages are relatively concentrated around 57–66%.
+
+5. The salary distribution among placed students is positively skewed, indicating that a small number of students received considerably higher salaries.
+
+6. The average salary is approximately 288,655.41, whereas the median salary is 265,000.
+
+7. All 67 missing salary values correspond to students who were not placed. Therefore, these values are structurally missing and should not be replaced with zero.
+
+These findings provide the initial understanding of student placement outcomes and will guide further bivariate and multivariate analysis.
